@@ -1,0 +1,5 @@
+{
+  "name": "OSCE Nurse Simulator",
+  "description": "A realistic OSCE training tool for specialist nurses with a simulated patient monitor, AI-driven physiological responses, and blood gas analysis.",
+  "requestFramePermissions": []
+}
